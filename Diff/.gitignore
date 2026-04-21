@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+.venv/
+venv/
+conda-meta/
+
+# Dataset and large files
+dataset/
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Training outputs
+weight/
+weights/
+checkpoints/
+checkpoint/
+logs/
+runs/
+result/
+results/
+generate_imgs/
+png_imgs/
+*.pt
+*.pth
+*.ckpt
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Local copied dataset for this repo
+data/
+Diff/data/

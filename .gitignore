@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset / copied images
+dataset/
+data/
+Diff/data/
+**/data/
+
+# Image files, avoid uploading datasets/assets/results
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+
+# Compressed datasets
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+weight/
+weights/
+checkpoint/
+checkpoints/
+Diff/weight/
+Diff/weights/
+
+# Training / inference outputs
+result/
+results/
+generate_imgs/
+png_imgs/
+runs/
+logs/
+tensorboard/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
